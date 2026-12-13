@@ -1,0 +1,8 @@
+{
+  "name": "Salzburg Netz Lade-Cockpit",
+  "country": [
+    "AT"
+  ],
+  "homeassistant": "2026.11.0",
+  "render_readme": true
+}

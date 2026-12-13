@@ -1,0 +1,13 @@
+{
+  "domain": "salzburg_netz_ladecockpit",
+  "name": "Salzburg Netz Lade-Cockpit",
+  "codeowners": [
+    "@p-h-a-b-e-r"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/p-h-a-b-e-r/salzburg-netz-ladecockpit",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/p-h-a-b-e-r/salzburg-netz-ladecockpit/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

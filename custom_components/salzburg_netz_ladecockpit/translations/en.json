@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Salzburg Netz Lade-Cockpit einrichten",
+        "description": "Wähle deinen Energiezähler, dein Fahrzeugprofil und dein 15-Minuten-Spitzenlimit.",
+        "data": {
+          "grid_power_entity": "Netz-Leistungssensor (W, z. B. HomeWizard P1)",
+          "grid_energy_entity": "Netz-Bezugszähler (kWh)",
+          "wallbox_power_entity": "Wallbox-Leistungssensor (W, optional)",
+          "car_brand": "Fahrzeugmarke / Profil",
+          "phases": "Lade-Phasen (1 oder 3)",
+          "peak_limit_kw": "15-Minuten-Spitzenlimit (kW)",
+          "buffer_kw": "Sicherheitspuffer (kW)",
+          "control_mode": "Steuerungsmodus",
+          "evcc_mqtt_topic": "evcc MQTT-Basistopic (falls evcc aktiv)"
+        }
+      }
+    }
+  }
+}
