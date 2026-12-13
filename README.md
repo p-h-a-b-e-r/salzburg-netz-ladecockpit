@@ -46,4 +46,4 @@ Nach der Einrichtung stehen automatisch folgende Entitäten bereit:
 
 ## Lizenz & Hinweis
 
-Veröffentlicht unter der **MIT-Lizenz**. Dies ist ein unabhängiges Open-Source-Community-Projekt und steht in keiner offiziellen Verbindung zur Salzburg AG oder Salzburg Netz GmbH. Tarifwerte basieren auf dem E-Control-Begutachtungsentwurf SNE-T-V 2027 und können jederzeit per Update angepasst werden.
+Veröffentlicht unter der **MIT-Lizenz**. Dies ist ein unabhängiges Open-Source-Community-Projekt und steht in keiner offiziellen Verbindung zur Salzburg AG oder Salzburg Netz GmbH. Tarifwerte basieren auf dem E-Control-Begutachtungsentwurf SNE-T-V 2027 und können jederzeit per Update angepasst werden. Nutzung auf eigene Gefahr!
